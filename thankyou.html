@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gracias por solicitar tu convenio con Blind Factory Nacional.">
+<title>Blind Factory — Solicitud de convenio recibida</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/core.css">
+<link rel="stylesheet" href="css/editorial.css">
+<style>
+.ty{min-height:100svh;position:relative;display:grid;align-items:center;overflow:hidden;background:#000}
+.ty-media{position:absolute;inset:0;z-index:0}
+.ty-media video{width:100%;height:100%;object-fit:cover;opacity:.5}
+.ty-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.3) 40%,rgba(0,0,0,.8))}
+.ty-nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;height:74px;padding:0 clamp(20px,4vw,44px)}
+.ty-nav img{height:36px;width:auto}
+.ty-nav a:last-child{font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:600;color:#fff;opacity:.85}
+.ty-nav a:last-child:hover{opacity:1;color:var(--orange)}
+.ty-in{position:relative;z-index:3;width:min(1100px,calc(100% - 44px));margin-inline:auto;padding:120px 0 70px;color:#f5f0e8}
+.ty-check{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--orange);margin-bottom:24px;animation:pop .6s var(--ease-out) both}
+.ty-check svg{width:30px;height:30px;stroke:#fff;stroke-width:2.4;fill:none}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.ty-in h1{margin:0;font-size:clamp(30px,4.4vw,54px);line-height:1.08;letter-spacing:-.025em;font-weight:600;max-width:20ch}
+.ty-in .body{color:rgba(255,255,255,.78);margin:18px 0 0;max-width:54ch}
+.ty-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:start;margin-top:40px}
+@media(max-width:820px){.ty-grid{grid-template-columns:1fr}}
+.ty-panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);padding:clamp(24px,3vw,34px)}
+.ty-panel h2{margin:0 0 20px;font-size:13px;text-transform:uppercase;letter-spacing:.16em;color:#fff}
+.ty-panel ol{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:s}
+.ty-panel li{display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start}
+.ty-panel li b{width:34px;height:34px;border:1px solid var(--orange);color:var(--orange);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.ty-panel li p{margin:0;font-size:14px;line-height:1.55;color:rgba(255,255,255,.8)}
+.ty-side{display:grid;gap:16px;align-content:start}
+.ty-side .row{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:14px;color:rgba(255,255,255,.84)}
+.ty-side .row svg{width:18px;height:18px;stroke:var(--orange);stroke-width:1.6;fill:none;flex:none}
+.ty-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+</style>
+</head>
+<body class="ed" data-page="bienesraices">
+<div class="sp-top" aria-hidden="true"><span></span></div>
+<div class="cur-dot" aria-hidden="true"></div>
+<div class="cur-ring" aria-hidden="true"></div>
+
+<nav class="ty-nav">
+  <a href="index.html" aria-label="Blind Factory"><img src="assets/logo-blind-wh-crop.svg" alt="Blind Factory"></a>
+  <a href="index.html">← Volver al inicio</a>
+</nav>
+
+<main class="ty">
+  <div class="ty-media" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="assets/img/desarrollo-hero.jpg"><source src="assets/video/hero-desarrollo.mp4" type="video/mp4"></video>
+  </div>
+  <div class="ty-in">
+    <div class="ty-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+    <p class="eyebrow gold rv">Solicitud recibida</p>
+    <h1 class="rv d1">Gracias<span data-ty-name></span>, ya tenemos tu solicitud de convenio.</h1>
+    <p class="body rv d2">Nuestro equipo revisará la información de <strong data-ty-page>tu proyecto</strong> y un especialista corporativo te contactará para estructurar tu convenio. Coordinamos logística a nivel nacional.</p>
+    <div class="ty-grid">
+      <div class="ty-panel rv d2">
+        <h2>Qué sigue</h2>
+        <ol>
+          <li><b>1</b><p>Revisamos el tamaño y ubicación de tu desarrollo.</p></li>
+          <li><b>2</b><p>Te contactamos para resolver dudas y validar el alcance.</p></li>
+          <li><b>3</b><p>Estructuramos tu convenio: precio preferencial, producción prioritaria e instalación por fases.</p></li>
+        </ol>
+      </div>
+      <div class="ty-side rv d3">
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-8-8"/><path d="M12 7v5l3 2"/></svg> Tiempo de respuesta: 24 horas hábiles</div>
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8" cy="8" r="1.4"/></svg> Convenio a la medida por volumen</div>
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg> Garantía de fábrica por escrito</div>
+        <div class="ty-actions">
+          <a class="btn solid" href="https://wa.me/527772844438" target="_blank" rel="noopener">Escríbenos por WhatsApp <span>→</span></a>
+          <a class="btn ghost" href="index.html">Volver al inicio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
